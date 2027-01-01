@@ -5,8 +5,8 @@
 Me chamo Adryan Emanuel da Rocha Guisso, tenho 18 anos e sou natural do Paraná. Finalizei meu Ensino Médio no 5°Colégio da Policia Militar. Atualmente, trabalho na área de desenvolvimento de sites e aplicativos. Sou apaixonado por tecnologia e compartilho minha rotina como Dev através do meu Instagram! 👇
 
 <div align="center">
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn">
+  <a href="https://instagram.com" target="_blank">
+    <img src="https://shields.io" alt="Instagram">
   </a>
 </div>
 
