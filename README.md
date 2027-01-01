@@ -6,7 +6,7 @@ Me chamo Adryan Emanuel da Rocha Guisso, tenho 18 anos e sou natural do Paraná.
 
 <div align="center">
   <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-Adryan%20Guisso-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:adryan.daroqueguisso@gmail.com">
     <img src="https://shields.io" alt="Gmail">
