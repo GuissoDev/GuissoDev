@@ -28,6 +28,7 @@ Me chamo Adryan Emanuel da Rocha Guisso, tenho 18 anos e sou natural do Paraná.
   <img align="left" alt="HTML5" title="HTML5" width="40px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
   <img align="left" alt="CSS3" title="CSS3" width="40px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
   <img align="left" alt="JavaScript" title="JavaScript" width="40px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+</div>
 
 <br/>
 <br/>
@@ -36,20 +37,12 @@ Me chamo Adryan Emanuel da Rocha Guisso, tenho 18 anos e sou natural do Paraná.
 
 ### 🖥️ Tecnologias
 
-  <img align="left" alt="AWS" title="AWS" width="40px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" />
+<div>
+  <img align="left" alt="AWS" title="AWS" width="55px" style="padding-right: 10px;" src="https://jsdelivr.net" />
   <img align="left" alt="Android Studio" title="Android Studio" width="40px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" /> 
   <img align="left" alt="Android" title="Android" width="40px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" />         
-</div>
   <img align="left" alt="Eclipse" title="Eclipse" width="40px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eclipse/eclipse-original.svg" />
   <img align="left" alt="VSC" title="VSC" width="40px" style="padding-right: 10px;" src="https://www.svgrepo.com/show/303535/visual-studio-code-logo.svg" />
-
-![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=for-the-badge&logo=socket.io&logoColor=white)
-
----
-
-<div align="center">
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=GuissoDev&theme=dracula&hide_border=true"/>
-  <img height="180em" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjJwenAxMmw5bXdwaG9sdW5idzY5ejRiOXl2ajV1aDgwNXRlZTN4biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/wKWxuUOcp9fdvckBty/giphy.gif" alt="GIF Animado"/>
 </div>
 
 ---
