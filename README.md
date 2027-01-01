@@ -2,14 +2,17 @@
 
 **`Desenvolvedor de Sites e Aplicativos`**
 
-Me chamo Adryan Emanuel da Rocha Guisso, tenho 18 anos e sou natural do Paraná. Estou cursando o ultimo ano do ensino médio no 5°CPM. Atualmente, trabalho na área de desenvolvimento de sites e aplicativos. Sou apaixonado por tecnologia e compartilho minha rotina como Dev através do meu Instagram! 👇
+Me chamo Adryan Emanuel da Rocha Guisso, tenho 18 anos e sou natural do Paraná. Finalizei meu Ensino Médio no 5°Colégio da Policia Militar. Atualmente, trabalho na área de desenvolvimento de sites e aplicativos. Sou apaixonado por tecnologia e compartilho minha rotina como Dev através do meu Instagram! 👇
 
 <div align="center">
   <a href="https://www.instagram.com/adryanguisso01/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-@adryanguisso01-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
   </a>
-  <a href="https://wa.me/5545999294666" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-(45)_99929--4666-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
+    <a href="https://www.linkedin.com/in/adryan-emanuel-guisso/" target="_blank">
+    <img src="https://shields.io" alt="LinkedIn">
+  </a>
+  <a href="mailto:adryan.daroqueguisso@gmail.com">
+    <img src="https://shields.io" alt="Gmail">
   </a>
 </div>
 
