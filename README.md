@@ -6,7 +6,7 @@ Me chamo Adryan Emanuel da Rocha Guisso, tenho 18 anos e sou natural do Paraná.
 
 <div align="center">
   <a href="https://instagram.com" target="_blank">
-    <img src="[https://shields.io" alt="Instagram](https://img . shields . io/badge/Instagram-@adryanguisso01-E4405F?style=for-the-badge&logo=instagram&logoColor=white)">
+    <img src="https://img . shields . io/badge/Instagram-@adryanguisso01-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
   </a>
 </div>
 
