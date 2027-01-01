@@ -45,6 +45,9 @@ Me chamo Adryan Emanuel da Rocha Guisso, tenho 18 anos e sou natural do Paraná.
   <img align="left" alt="VSC" title="VSC" width="40px" style="padding-right: 10px;" src="https://www.svgrepo.com/show/303535/visual-studio-code-logo.svg" />
 </div>
 
+<br/>
+<br/>
+
 ---
 
 ### 📁 Meu Portfólio
