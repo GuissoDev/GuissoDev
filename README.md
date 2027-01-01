@@ -1,18 +1,18 @@
 # 🧑‍💻 GuissoDev
 
-**`Desenvolvedor Mobile & Web | Java • Kotlin • C# • AWS`**
+**`Desenvolvedor de Sites e Aplicativos`**
 
-Olá! Me chamo **Adryan Emanuel da Rocha Guisso**, sou desenvolvedor focado na criação de aplicações Android nativas, sistemas web e APIs integradas em nuvem. Atualmente busco minha primeira oportunidade como **Desenvolvedor Júnior ou Estagiário** para contribuir com soluções práticas, código limpo e aprendizado contínuo.
+Eu chamo Adryan Emanuel da Rocha Guisso, tenho 18 anos e sou natural do Paraná. Estou cursando o último ano do ensino médio no 5°CPM. Atualmente, trabalho na área de desenvolvimento de sites e aplicativos. Sou apaixonado por tecnologia e compartilho minha rotina como Dev através do meu Instagram! 👇
 
 <div align="center">
   <a href="https://linkedin.com" target="_blank">
-    <img src="[COLE_AQUI_LINK_BADGE_LINKEDIN]" alt="LinkedIn">
+    <img src="[SHIELDS]/LinkedIn-Adryan%20Guisso-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:adryan.daroqueguisso@gmail.com">
-    <img src="[COLE_AQUI_LINK_BADGE_GMAIL]" alt="Gmail">
+    <img src="[SHIELDS]/Gmail-adryan.daroqueguisso@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
   </a>
   <a href="https://instagram.com" target="_blank">
-    <img src="[COLE_AQUI_LINK_BADGE_INSTAGRAM]" alt="Instagram">
+    <img src="[SHIELDS]/Instagram-@adryanguisso01-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
   </a>
 </div>
 
@@ -21,12 +21,12 @@ Olá! Me chamo **Adryan Emanuel da Rocha Guisso**, sou desenvolvedor focado na c
 ### 🤖 Linguagens
 
 <div>
-  <img align="left" alt="Kotlin" title="Kotlin" width="40px" style="padding-right: 10px;" src="[BASE_DEVICON]/kotlin/kotlin-original.svg" />          
-  <img align="left" alt="Java" title="Java" width="40px" style="padding-right: 10px;" src="[BASE_DEVICON]/java/java-original.svg" />
-  <img align="left" alt="C#" title="C#" width="40px" style="padding-right: 10px;" src="[BASE_DEVICON]/csharp/csharp-original.svg" />
-  <img align="left" alt="HTML5" title="HTML5" width="40px" style="padding-right: 10px;" src="[BASE_DEVICON]/html5/html5-original.svg" />
-  <img align="left" alt="CSS3" title="CSS3" width="40px" style="padding-right: 10px;" src="[BASE_DEVICON]/css3/css3-original.svg" />
-  <img align="left" alt="JavaScript" title="JavaScript" width="40px" style="padding-right: 10px;" src="[BASE_DEVICON]/javascript/javascript-original.svg" />
+  <img align="left" alt="Kotlin" title="Kotlin" width="40px" style="padding-right: 10px;" src="[DEVICON]/kotlin/kotlin-original.svg" />          
+  <img align="left" alt="Java" title="Java" width="40px" style="padding-right: 10px;" src="[DEVICON]/java/java-original.svg" />
+  <img align="left" alt="C#" title="C#" width="40px" style="padding-right: 10px;" src="[DEVICON]/csharp/csharp-original.svg" />
+  <img align="left" alt="HTML5" title="HTML5" width="40px" style="padding-right: 10px;" src="[DEVICON]/html5/html5-original.svg" />
+  <img align="left" alt="CSS3" title="CSS3" width="40px" style="padding-right: 10px;" src="[DEVICON]/css3/css3-original.svg" />
+  <img align="left" alt="JavaScript" title="JavaScript" width="40px" style="padding-right: 10px;" src="[DEVICON]/javascript/javascript-original.svg" />
 </div>
 
 <br/>
@@ -34,14 +34,14 @@ Olá! Me chamo **Adryan Emanuel da Rocha Guisso**, sou desenvolvedor focado na c
 
 ---
 
-### 🖥️ Tecnologias & Ferramentas
+### 🖥️ Tecnologias
 
 <div>
-  <img align="left" alt="AWS" title="AWS" width="55px" style="padding-right: 10px;" src="[BASE_DEVICON]/amazonwebservices/amazonwebservices-plain-wordmark.svg" />
-  <img align="left" alt="Android Studio" title="Android Studio" width="40px" style="padding-right: 10px;" src="[BASE_DEVICON]/androidstudio/androidstudio-original.svg" /> 
-  <img align="left" alt="Android" title="Android" width="40px" style="padding-right: 10px;" src="[BASE_DEVICON]/android/android-original.svg" />         
-  <img align="left" alt="Eclipse" title="Eclipse" width="40px" style="padding-right: 10px;" src="[BASE_DEVICON]/eclipse/eclipse-original.svg" />
-  <img align="left" alt="VS Code" title="VS Code" width="40px" style="padding-right: 10px;" src="[BASE_DEVICON]/vscode/vscode-original.svg" />
+  <img align="left" alt="AWS" title="AWS" width="50px" style="padding-right: 10px;" src="[DEVICON]/amazonwebservices/amazonwebservices-plain-wordmark.svg" />
+  <img align="left" alt="Android Studio" title="Android Studio" width="40px" style="padding-right: 10px;" src="[DEVICON]/androidstudio/androidstudio-original.svg" /> 
+  <img align="left" alt="Android" title="Android" width="40px" style="padding-right: 10px;" src="[DEVICON]/android/android-original.svg" />         
+  <img align="left" alt="Eclipse" title="Eclipse" width="40px" style="padding-right: 10px;" src="[DEVICON]/eclipse/eclipse-original.svg" />
+  <img align="left" alt="VSC" title="VSC" width="40px" style="padding-right: 10px;" src="[DEVICON]/vscode/vscode-original.svg" />
 </div>
 
 <br/>
@@ -51,17 +51,31 @@ Olá! Me chamo **Adryan Emanuel da Rocha Guisso**, sou desenvolvedor focado na c
 
 ---
 
-### 📁 Projetos em Destaque
+<div align="center">
+  <img height="180em" src="https://herokuapp.com"/>
+  <img height="180em" src="https://giphy.com" alt="GIF Animado"/>
+</div>
 
-| Projeto | Descrição | Tecnologias |
-| :--- | :--- | :--- |
-| [**LordSeg - App de Suporte**](https://github.com) | Ecossistema mobile com chat em tempo real (STOMP), upload de mídias, controle de acesso (RBAC) e autenticação JWT. | `Java` `Android` `WebSockets` `REST API` |
-| [**App de Ofertas**](https://github.com) | Aplicativo Android nativo para publicação e gestão de ofertas integrado a banco relacional e backend na nuvem. | `Java` `Android` `MySQL` `AWS` |
-| [**Pizzaria & Lanchonete**](https://github.com) | Landing page responsiva focada em apresentação de cardápio e conversão de pedidos locais. | `HTML5` `CSS3` `JavaScript` |
-| [**Assistência de Máquina de Lavar**](https://github.com) | Site institucional otimizado para captação de clientes e agendamento de serviços técnicos. | `HTML5` `CSS3` `JavaScript` |
+---
+
+### 📁 Meu Portfólio
+
+- [**Aplicativo Java de Ofertas**](https://github.com)
+- [**App de Conversa Cliente/Suporte**](https://github.com)
+- [**Página para Pizzaria e Lanchonete**](https://github.com)
+- [**Página para Assistência de Máquina de Lavar**](https://github.com)
 
 ---
 
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com">
+    <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com">
+    <img alt="Snake animation" src="https://githubusercontent.com" />
+  </picture>
+
+  <br/>
+  <br/>
+
   <img src="https://giphy.com" alt="GIF Decorativo" />
 </div>
